@@ -1,47 +1,14 @@
-<div align="center">
-
-![CANARY — A physical approval interface for risky AI actions](docs/canary-hero.svg)
-
 # CANARY
 
-**Miners had canaries. Autonomous AI needs one too.**
+**AI가 파일을 지우려 할 때, 책상 위 작은 로봇이 먼저 사람에게 묻는다면?**
 
-위험한 AI 행동을 표정과 움직임으로 알리고, 사람이 물리적으로 승인하거나 중단하는 인터페이스 프로토타입
+CANARY는 작업의 위험도를 눈 모양과 몸짓으로 보여줍니다. 가장 높은 위험 단계에서는 몸통을 길게 터치해야 예제 폴더의 삭제 작업이 실행됩니다. 30초 동안 응답이 없으면 거부됩니다.
 
-[![Project Status](https://img.shields.io/badge/status-hackathon_prototype-facc15?style=flat-square&labelColor=111827)](#프로젝트-상태)
-[![TOYTHON 2026](https://img.shields.io/badge/TOYTHON-2026-38bdf8?style=flat-square&labelColor=111827)](#프로젝트-개요)
-[![Board](https://img.shields.io/badge/board-NU--40_DK-8b5cf6?style=flat-square&labelColor=111827)](#하드웨어-준비)
-[![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square&labelColor=111827)](LICENSE)
+[![실물 시연 영상 표지](docs/canary-demo-cover.jpg)](https://taehuni.github.io/Canary/media/canary-hardware-demo.mp4)
 
-### [▶ 하드웨어 없이 시뮬레이터 체험하기](https://taehuni.github.io/Canary/)
+[실물 시연 보기 · 29초](https://taehuni.github.io/Canary/media/canary-hardware-demo.mp4) · [OLED 표정 시뮬레이터](https://taehuni.github.io/Canary/)
 
-</div>
-
----
-
-## 프로젝트 개요
-
-CANARY는 자율 AI 에이전트가 파일 삭제처럼 위험할 수 있는 작업을 제안했을 때, 작은 로봇이 OLED 표정과 서보 움직임으로 위험도를 전달하는 해커톤 프로토타입입니다. 높은 위험도의 작업은 몸통을 길게 터치해야 승인되며, 응답이 없으면 30초 후 거부됩니다.
-
-TOYTHON 2026에서 **NU-40 DK(nRF52840), 128×64 OLED, 터치 센서, 서보 모터**를 사용해 제한된 시간 안에 아이디어를 시연하는 데 초점을 맞췄습니다. 실제 AI 서비스에 연결된 완성형 보안 제품이 아니라, 사람이 AI의 행동을 물리적으로 확인하는 상호작용을 실험한 결과물입니다.
-
-```mermaid
-flowchart LR
-    A[AI 작업 제안] --> B[Host 위험도 계산]
-    B -->|USB Serial| C[CANARY 표정·움직임]
-    C --> D{사람의 물리 입력}
-    D -->|몸통 길게 터치| E[승인]
-    D -->|취소 또는 30초 경과| F[거부]
-    E --> G[격리된 fake_repo에서 실행]
-```
-
-## 실제 하드웨어 시연
-
-[![CANARY 실제 하드웨어 시연 영상](docs/canary-demo-cover.jpg)](https://taehuni.github.io/Canary/media/canary-hardware-demo.mp4)
-
-**[▶ CANARY 하드웨어 시연 영상 보기 (29초)](https://taehuni.github.io/Canary/media/canary-hardware-demo.mp4)**
-
-웹 화면에서 작업을 제안하고, 위험도에 따라 실제 장치의 OLED 표정이 달라지는 과정을 촬영한 영상입니다. 브라우저 호환성을 위해 원본 영상을 H.264 형식으로 변환했습니다.
+TOYTHON 2026에서 제작한 프로토타입입니다. 시연에서는 규칙 기반 호스트가 작업을 제안하고 위험도를 계산합니다.
 
 ## 프로젝트 상태
 
