@@ -10,6 +10,11 @@ CANARY는 작업의 위험도를 눈 모양과 몸짓으로 보여줍니다. 기
 
 TOYTHON 2026에서 제작한 프로토타입입니다. 시연에서는 규칙 기반 호스트가 작업을 제안하고 위험도를 계산합니다.
 
+**실물과 웹에서 확인할 수 있는 것**
+
+- [실물 영상](https://taehuni.github.io/Canary/media/canary-hardware-demo.mp4)에서는 경고 표정이 뜬 뒤 몸통을 길게 눌러 승인하는 과정을 볼 수 있습니다.
+- [웹 시뮬레이터](https://taehuni.github.io/Canary/)에서는 보드 없이 OLED 표정을 살펴볼 수 있습니다. 실제 파일 처리와 승인 대기는 [호스트 프로그램](host/controller.py)에서 담당합니다.
+
 ## 프로젝트 상태
 
 > **Status: Hackathon Prototype / Archived**
@@ -169,7 +174,7 @@ canary/
 
 TOYTHON 2026 서울 AI 허브 피지컬 AI 해커톤에서 시작한 팀 프로젝트입니다.
 
-- 민태훈
+- 민태훈 · [실물 시연 영상 정리](https://github.com/taehuni/Canary/commit/6ce694f630f998d2698ea48b30cc31e606e542fb) · [웹 시뮬레이터 배포 설정](https://github.com/taehuni/Canary/commit/2784d25d49d55d25b52a5573f18aa024f3c67cb0)
 - 박태영
 - 신종목
 
